@@ -1,0 +1,94 @@
+{
+    "name": "Zanet",
+    "hunger": 38,
+    "happiness": 95,
+    "cleanliness": 51,
+    "lastUpdate": 1764871316,
+    "history": [
+        {
+            "time": "23:17",
+            "hunger": 12,
+            "happiness": 91,
+            "cleanliness": 21
+        },
+        {
+            "time": "23:17",
+            "hunger": 0,
+            "happiness": 100,
+            "cleanliness": 21
+        },
+        {
+            "time": "23:17",
+            "hunger": 0,
+            "happiness": 100,
+            "cleanliness": 21
+        },
+        {
+            "time": "23:18",
+            "hunger": 0,
+            "happiness": 100,
+            "cleanliness": 21
+        },
+        {
+            "time": "23:18",
+            "hunger": 0,
+            "happiness": 100,
+            "cleanliness": 21
+        },
+        {
+            "time": "23:18",
+            "hunger": 15,
+            "happiness": 100,
+            "cleanliness": 1
+        },
+        {
+            "time": "23:18",
+            "hunger": 15,
+            "happiness": 100,
+            "cleanliness": 100
+        },
+        {
+            "time": "00:48",
+            "hunger": 100,
+            "happiness": 56,
+            "cleanliness": 74
+        },
+        {
+            "time": "00:48",
+            "hunger": 70,
+            "happiness": 66,
+            "cleanliness": 74
+        },
+        {
+            "time": "00:48",
+            "hunger": 85,
+            "happiness": 91,
+            "cleanliness": 54
+        },
+        {
+            "time": "00:48",
+            "hunger": 55,
+            "happiness": 100,
+            "cleanliness": 54
+        },
+        {
+            "time": "00:50",
+            "hunger": 57,
+            "happiness": 99,
+            "cleanliness": 54
+        },
+        {
+            "time": "00:50",
+            "hunger": 27,
+            "happiness": 100,
+            "cleanliness": 54
+        },
+        {
+            "time": "01:01",
+            "hunger": 38,
+            "happiness": 95,
+            "cleanliness": 51
+        }
+    ],
+    "tasks": []
+}
